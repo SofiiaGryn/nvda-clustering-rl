@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Data (downloaded, can be re-created)
+data/
+
+# Not needed in the repo
+main.py
+
+# macOS
+.DS_Store
+
+# Environments and notebook checkpoints
+.venv/
+.ipynb_checkpoints/
